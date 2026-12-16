@@ -216,7 +216,7 @@ export function HomePage() {
             {isDark ? <Sun className="size-[18px]" /> : <MoonStar className="size-[18px]" />}
           </IconButton>
           <a
-            href="https://github.com/jameskbb/tierboard"
+            href="https://github.com/jameskrape/tierboard"
             target="_blank"
             rel="noreferrer noopener"
             aria-label="Tierboard on GitHub"
